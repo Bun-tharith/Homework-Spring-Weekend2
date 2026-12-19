@@ -1,4 +1,3 @@
-
 package kh.edu.istad.springhw2.Model;
 
 import jakarta.persistence.*;
@@ -26,11 +25,11 @@ public class Enrollment {
 
     private Boolean paymentStatus;
 
-    @ManyToOne(fetch = FetchType.LAZY)
+    @ManyToOne
     @JoinColumn(name = "course_id")
     private Course course;
 
-    @ManyToOne(fetch = FetchType.LAZY)
+    @ManyToOne
     @JoinColumn(name = "student_id")
     private StudentProfile student;
 }
